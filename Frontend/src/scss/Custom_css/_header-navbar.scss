@@ -1,0 +1,275 @@
+ 
+  /********************sidebar nav ************************/
+/* Custom styles for the close button */
+.custom-close-button {
+  color: whitesmoke !important; 
+
+}
+:root {
+  --cui-close-button-color: whitesmoke; /* CoreUI variable (example) */
+}
+
+
+.sidebar-nav .nav-link{
+  padding: 0.85rem;
+  box-sizing: border-box;   
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Logo Styles */
+.sidebar-logo {
+  max-height: 50px; /* Prevents logo from becoming too tall */
+  object-fit: contain; /* Ensures logo maintains aspect ratio */
+}
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .sidebar-custom {
+    //position: fixed;
+    width: 250px; /* Adjust as needed */
+  }
+  .sidebar-header .sidebar-logo {
+    width: 100px; /* Adjust logo size for mobile */
+  }
+}
+.nav-item-custom:hover {
+    padding: 0 !important;
+    box-sizing: border-box;
+    background-color: #004a66;
+}
+
+  .sidebar-custom {
+    background-color:#004a66; 
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  .sidebar-nav {
+    flex-grow: 1;
+    overflow-y: auto; 
+  }
+/* Fixed "Help Center" at the bottom */
+   .sidebar-footer {
+    margin-top: auto; 
+    background-color: #f68121; 
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    cursor:pointer;
+    flex-shrink: 0;
+    
+  }  
+  .help-center-item {
+    background-color: #f68121 !important; 
+    
+    
+  }
+  
+  .help-center-icon {
+    color: orange !important;
+  }
+  
+  /* Sidebar header (logo and close button) */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #a4c5d1;
+  flex-shrink: 0; /* Ensure header doesn't shrink */
+}
+  .sidebar-footer .nav-link :hover{
+    background-color: #f68121;
+    font-weight: 600;
+    
+  }
+  .sidebar-footer .nav-link :active{
+    background-color: #f68121;
+    font-weight: 600;
+    
+  }
+
+  .nav-link {
+    color:whitesmoke !important;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    font-weight: normal; 
+   
+  }
+  //active link color
+  .nav-link.active {
+    background-color:#a4c5d1 !important;
+    color: #004a66 !important; 
+    font-weight: 600 !important;
+    border-radius: 5px;
+  }
+ /* Ensure Help Center nav-link is always orange */
+.nav-link.help-center-item.active {
+  background-color: #f68121 !important; 
+  font-weight: bold; 
+}
+
+.nav-link.help-center-item:hover {
+  background-color: #f68121 !important;
+}
+
+
+  .sidebar-nav .nav-link:hover {
+    color: #004a66 !important;
+    background-color: #a4c5d1 !important;
+    box-sizing: border-box;   
+    display: flex;
+    align-items: center;
+   // margin: 0.5rem 0 0.5rem 0;
+   
+  }
+  .app-dropdown-icon {
+    font-size: 20px;
+    margin-right: 0.5rem !important;
+
+ }
+
+  /***************************header dropdown*****************************/
+  .dropdown-item:active {
+    color: var(--cui-dropdown-link-active-color);
+    text-decoration: none;
+    background-color: #a4c5d1;
+  }
+
+
+ /*************************** APP header dropdown*****************************/
+ .user-info {
+  display: flex;
+  flex-direction: column;
+  word-wrap: break-word;
+
+}
+.user-dropdown-item {
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap; 
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.user-icon{
+  margin-right: 8px;
+  position: relative;
+  top:12px;
+  
+}
+/* For tablet-sized screens (768px or less) */
+@media (max-width: 768px) {
+  .user-dropdown-item {
+    padding: 8px 10px;
+  }
+
+  .user-icon {
+  //  font-size: 36px;
+   top:0;
+   margin-bottom: 0.25rem;
+  }
+
+  .user-name {
+    font-size: 0.95rem; /* Slightly smaller font */
+  }
+
+  .user-email, .user-id {
+    font-size: 0.85rem;
+  }
+}
+
+/* For mobile screens (576px or less) */
+@media (max-width: 576px) {
+  .user-dropdown-item {
+    padding: 6px 8px;
+  }
+
+  .user-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .user-name {
+    font-size: 0.9rem; /* Further reduce font size */
+  }
+
+  .user-email, .user-id {
+    font-size: 0.75rem;
+  }
+}
+
+
+
+
+
+
+
+  /**************************************Paginatiion css ********************************************/
+  .page-link.active, .active > .page-link {
+    z-index: 3;
+    color:#004a66;
+    font-weight: 700;
+    background-color:white;
+    border-color:#004a66;
+  }
+  .page-link.active, .active {
+    background-color:white;
+    border-color:#004a66;
+  }
+  .page-link {
+    position: relative;
+    display: block;
+    padding: var(--cui-pagination-padding-y) var(--cui-pagination-padding-x);
+    font-size: var(--cui-pagination-font-size);
+    color: #004a66;
+    text-decoration: none;
+    background-color: var(--cui-pagination-bg);
+    border: var(--cui-pagination-border-width) solid var(--cui-pagination-border-color);
+  
+}
+  
+/********************************************* Menu Header ********************************************************/
+.tab-item {
+  border-radius: 5px;
+  font-weight: normal; /* Default weight */
+  background-color: white;
+  transition: background-color 0.3s, color 0.3s;
+  cursor: pointer;
+  color: black;
+}
+
+.tab-item.selected {
+  font-weight: bold;
+  background-color: #a4c5d1;
+  color: #004a66;
+}
+
+.tab-link {
+  text-decoration: none; /* Removes the underline */
+  color: inherit; /* Inherit color from parent */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .d-flex {
+    flex-direction: column; /* Stack items vertically */
+  }
+
+  .tab-item {
+    margin-bottom: 10px; /* Add spacing between items */
+  }
+}
+
+@media (min-width: 769px) {
+  .d-flex {
+    flex-direction: row; /* Align items horizontally */
+  }
+
+  .tab-item {
+    margin-bottom: 0; /* Remove bottom margin */
+  }
+}

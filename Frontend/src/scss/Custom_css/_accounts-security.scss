@@ -1,0 +1,31 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap:5rem; 
+    margin:1.5rem 0; 
+    padding:0 1.5rem;
+  }
+  @media (max-width: 1200px) {
+    .grid-container {
+      grid-template-columns: repeat(2, 1fr); /* Two columns on medium screens */
+      gap: 3rem; /* Reduced gap */
+    }
+  }
+
+  @media (max-width: 768px) {
+    .grid-container {
+      grid-template-columns: 1fr; /* Single column on small screens */
+      gap: 2rem; /* Reduced gap */
+      padding: 0 1rem; /* Adjusted padding */
+    }
+  }
+  .password-guide{
+    list-style-type: circle;
+  }
+  
+  .security-right-text{
+    position:relative;
+     top:5.5rem;
+     background:#edf2f4;
+     padding:0.5rem;
+  }

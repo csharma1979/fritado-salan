@@ -1,0 +1,137 @@
+/* Tables */
+
+.table {
+  margin-bottom: 0;
+
+  thead {
+    border-bottom: 4px solid #e7eaee;
+
+    th {
+      padding: 1.25rem;
+      border-top: 0;
+      border-bottom-width: 1px;
+      font-weight: 600;
+      color: #252b36f2;
+      font-weight: initial;
+
+      i {
+        margin-left: 0.325rem;
+      }
+    }
+  }
+
+  th,
+  td {
+    vertical-align: middle;
+    line-height: 1;
+    padding: 0.75rem;
+    color: #252b36f2;
+    white-space: nowrap;
+    cursor: pointer;
+
+    img {
+      width: 36px;
+      height: 36px;
+      border-radius: 100%;
+    }
+
+    .badge {
+      margin-bottom: 0;
+    }
+  }
+
+  &.table-borderless {
+    border: none;
+
+    tr,
+    td,
+    th {
+      border: none;
+
+    }
+  }
+}
+
+svg {
+  cursor: pointer;
+}
+
+/* Add these styles in your CSS or use inline styles as needed */
+.col-sno {
+  flex: 0 0 40px;
+}
+.col-email{
+  flex: 0 0 180px;
+}
+.col-name,
+.col-company
+{
+  flex: 0 0 180px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.col-phoneno,
+.col-status {
+  flex: 0 0 180px;
+}
+
+.col-date {
+  flex: 0 0 120px;
+}
+
+.col-action {
+  display: flex;
+  justify-content: flex-end;
+  flex: 1;
+  text-align: center;
+}
+
+
+
+.email-switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 22px;
+}
+
+.email-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider-email {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #d9534f;
+  transition: 0.4s;
+  border-radius: 34px;
+}
+
+.slider-email:before {
+  position: absolute;
+  content: "";
+  height: 18px;
+  width: 18px;
+  left: 2px;
+  bottom: 2px;
+  background-color: white;
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider-email {
+  background-color: #28a745;
+}
+
+input:checked + .slider-email:before {
+  transform: translateX(22px);
+}

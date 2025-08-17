@@ -1,0 +1,229 @@
+.pricing-container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+    align-items: flex-start;
+	gap: 0.75rem; 
+  }
+  .pricing-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+  }
+.planCard{
+	flex: 1 1 30%; 
+    max-width: 300px; 
+    padding:2.4rem 0;
+    transition: all 0.3s ease-in-out; 
+    overflow: hidden; 
+    margin-bottom: 0;
+	flex: 1;
+    display: flex;
+    flex-direction: column;
+    
+}
+.planCard.open {
+    max-height: 1000px; 
+}
+.plan-card-container{
+	height: 100%;
+    border-radius: 1rem;
+    background-color: #d8e1e35e;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-y: scroll;
+  
+}
+.planCardWrapper{
+	height: 100%;
+    padding: 2rem 2.4rem;
+    border-radius: inherit;
+	display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    flex: 1;
+}
+.planCardHeader{
+	position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 1.8rem;
+    margin-bottom: 1.2rem;
+
+}
+.PlanCard_PriceBlock{
+	display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+.PlanCard_planName{
+	font-weight: 800;
+  
+}
+.PlanCard_planUseDescription{
+    text-align: center;
+}
+.PlanCard_planCardPrice{
+	display: flex;
+	align-items: flex-end;
+	margin-bottom:0.5rem;
+}
+.PlanCard_optionPrice{
+	padding-top: 1rem;
+	display: flex;
+	
+}
+.PlanCard_priceSymbol{
+	margin-right:0.2rem;
+	font-size: 1.2rem;
+
+}
+.PlanCard_mm_yy{
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+}
+.PlanCard_operationsContainer{
+	border-radius:0.4rem;
+	border:2px solid #0149645e;
+	text-align:center;
+	padding: .8rem;
+}
+.PlanCard_descWrapper{
+	display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 2.8rem;
+
+}
+.PlanCard_planFeatures{
+	margin-top: 1.2rem;
+}
+.PlanCard_planFeatures{
+	display: flex;
+	flex-direction: column;
+	gap:5px;
+	align-items: center;
+	margin-bottom:0.8rem;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.pricing-button{
+	border-radius:0.4rem;
+}
+
+/* Base styles for mobile-first approach */
+.planCard {
+    max-width: 100%; 
+    margin-right: 0; 
+}
+
+.plan-card-container {
+    padding: 1rem; 
+	margin:0 0.8rem;
+}
+
+.planCardWrapper {
+    padding: 1rem; 
+}
+
+.PlanCard_planName, .PlanCard_priceSymbol {
+    font-size: 1rem; 
+}
+
+.PlanCard_planCardPrice {
+    flex-direction: column; 
+}
+
+/* Tablet screens */
+@media (min-width: 768px) {
+    .planCard {
+        max-width: 45%;
+       
+    }
+    
+}
+
+@media (min-width: 992px) {
+    .planCard {
+        max-width: 30%; 
+        
+    }
+}
+.payment-item.bg-color{
+    background-color: #080a0c0d;
+    
+}
+.payment-item{
+    cursor: pointer;
+}
+
+.payment-item.bg-white-color {
+    background-color: white;
+   
+  }
+  .payment-item:hover {
+    background-color: #edf2f4; 
+    transition: background-color 0.3s ease;
+  }
+  .dropdown-menu-box {
+    position: absolute;
+    top: 100%; 
+    right:0;
+    width: 150px;
+    z-index: 1000;
+  }
+  
+  .dropdown-item-box {
+    padding: 10px;
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    width: 100%;
+    text-align: left;
+  }
+  
+  .dropdown-item-box:hover {
+    background-color: #f0f0f0;
+  }
+  
+
+/****table custom css****/
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .custom-table td {
+    padding: 6px 5px;
+    vertical-align: middle;
+  }
+  
+  .custom-table td {
+    white-space: nowrap; 
+    overflow: hidden; 
+    text-overflow: ellipsis; 
+  }
+  .custom-table td:first-child {
+    color: #333;
+    width: 60%;
+    
+  }
+  
+  .custom-table td:last-child {
+    text-align: left;
+    width: 40%;
+  }
+  
+
+
+
+
+
+
+

@@ -1,0 +1,44 @@
+
+  @media (max-width: 576px) {
+    .icon-div-connect {
+      width: 100%;
+      margin-bottom: 10px; 
+         min-width: 100px;
+    }
+  }
+  
+  @media (min-width: 1200px) {
+    .icon-div-connect {
+      width: auto;
+      padding: 20px; 
+    }
+  }
+  @media (min-width: 768px) {
+    .icon-div-connect {
+      min-width: 150px;
+      max-width: 180px;
+    }
+  }
+  
+  @media (min-width: 992px) {
+    .icon-div-connect {
+      min-width: 180px;
+      max-width: 220px;
+    }
+  }
+  
+  .custom-react-icon{
+    cursor: pointer;
+  }
+  pre{
+    display: block;
+    margin:0;
+    font-size:0.9rem;
+    overflow: auto;
+  }
+  .guide-container{
+    border:1px solid #dbdfe6;
+    border-radius: 0.375rem; 
+    margin-bottom: 1.5rem;
+    background-color: #eff3f3;
+  }

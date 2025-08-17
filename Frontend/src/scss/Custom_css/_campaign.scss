@@ -1,0 +1,45 @@
+.campaign-tab-button  {
+  border: none;
+  background-color: transparent;
+  padding: 0.5rem 1rem;
+  transition: all 0.2s ease-in-out;
+  color: #333;
+  border-radius: 999px;
+  
+}
+
+.campaign-tab-button :hover {
+  background-color: #f0f0f0;
+}
+
+.campaign-tab-button .active {
+  background-color: #2f82a2db;
+  color: #000;
+  font-weight: bold;
+}
+
+
+/*************************************************** scheduke modal css *************************************************/
+.schedule-panel {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 400px;
+  height: 100%;
+  background-color: #f8f9fa;
+  box-shadow: -2px 0 6px rgba(0, 0, 0, 0.1);
+  transition: right 0.3s ease-in-out;
+  z-index: 1050;
+}
+
+.schedule-panel.open {
+  right: 0;
+}
+
+.panel-header {
+  border-bottom: 1px solid #dee2e6;
+}
+
+.panel-body {
+  overflow-y: auto;
+}
